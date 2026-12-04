@@ -4,7 +4,7 @@
 from api import call_model
 from checks import check_json  # 준비된 형식 검사. 내용 평가는 직접 합니다.
 
-provider = "openai"  # openai, gemini, qwen, kt 중 준비된 모델을 선택합니다.
+provider = "kt"  # openai, gemini, qwen, kt 중 준비된 모델을 선택합니다.
 
 # 다른 시험 입력도 한 번에 하나씩 골라 실행하세요. 반복 호출하지 않습니다.
 cases = [
@@ -16,7 +16,9 @@ case_index = 0  # 0, 1, 2로 바꿔 정상·누락·경계 사례를 각각 시�
 question = cases[case_index]
 
 # 이 공통 지시가 설계 대상입니다. 랩에서는 목표·조건·출력을 구체화하세요.
-instructions = """일정을 JSON으로 바꿔 줘."""
+instructions = """일정에서 title, date, owner 세 키를 가진 JSON 객체 하나만 출력하세요. title은 업무 이름 문자열입니다. 
+date는 명시된 연·월·일을 YYYY-MM-DD로 쓰고 상대 날짜이거나 일부가 빠지면 null로 쓰세요. 
+owner는 명시된 사람 이름만 쓰고 미정·누락이면 null로 쓰세요. 설명과 마크다운 코드 블록은 출력하지 마세요."""
 print("\n실행 모드: 실제 LLM")
 print("보낸 공통 지시:\n", instructions)
 print("보낸 입력:\n", question)

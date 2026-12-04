@@ -26,4 +26,4 @@ json_data = json.loads(answer)
 
 
 print(json_data["owner"])
-print(f"{json_data['title']}인 사람은 {json_data['date']}에  {json_data['owner']}님이다")
+# print(f"{json_data['title']}인 사람은 {json_data['date']}에  {json_data['owner']}님이다")
