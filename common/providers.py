@@ -21,6 +21,8 @@ else:
 LOCAL_MODELS = {
     "qwen": "qwen2.5:0.5b",
     "kt": "hf.co/mykor/Midm-2.0-Mini-Instruct-gguf:Q4_K_M",
+    "lg": "hf.co/LGAI-EXAONE/EXAONE-4.0-1.2B-GGUF:Q4_K_M",
+    
 }
 
 

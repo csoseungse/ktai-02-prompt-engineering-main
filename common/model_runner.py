@@ -14,7 +14,7 @@ def call_model(prompt, version="연습", provider="openai", instructions=""):
     if not isinstance(instructions, str):
         raise SystemExit("공통 지시는 문자열로 작성하세요.")
     full_prompt = f"[공통 지시]\n{instructions}\n\n[사용자 입력]\n{prompt}" if instructions else prompt
-    if provider not in ("openai", "gemini", "qwen", "kt"):
+    if provider not in ("openai", "gemini", "qwen", "kt", "lg"):
         raise SystemExit("provider는 openai, gemini, qwen, kt 중 하나를 선택하세요.")
     model = get_model_id(provider)
     path = ROOT / "outputs/prompt-runs.jsonl"
