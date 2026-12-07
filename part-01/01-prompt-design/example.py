@@ -3,7 +3,7 @@
 # API 키와 모델 ID는 02 최상위 .env에서 읽습니다.
 from api import call_model
 
-provider = "lg"  # openai, gemini, qwen, kt 중 준비된 모델을 선택합니다.
+provider = "openai"  # openai, gemini, qwen, kt 중 준비된 모델을 선택합니다.
 
 question = """
 앱 점검은 12월 8일에 진행하기로 했다. 
